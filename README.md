@@ -1,6 +1,20 @@
-# 🥄 Sporky
+<p align="center">
+  <img src="sporky-icon.png" width="160" alt="Sporky icon">
+</p>
 
-A recipe manager for Windows, built for the kitchen. Browse your recipes, cook step by step with timers and unit conversions, plan meals, and build a shopping list. Your recipes are plain `.md` files in a folder you control: on your PC, a shared drive or a NAS.
+<h1 align="center">Sporky</h1>
+
+<p align="center">
+  <b>A recipe manager for Windows, built for the kitchen.</b><br>
+  Browse your recipes, cook step by step with timers and unit conversions, plan meals, and build a shopping list.<br>
+  Your recipes are plain <code>.md</code> files in a folder you control.
+</p>
+
+<p align="center">
+  <a href="https://dotnet.microsoft.com/download/dotnet/10.0"><img src="https://img.shields.io/badge/.NET-10-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 10"></a>
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0F6E56?style=flat-square&logo=windows&logoColor=white" alt="Windows 10 and 11">
+  <a href="https://ko-fi.com/Y4I52CVTA8"><img src="https://img.shields.io/badge/Ko--fi-support-72a4f2?style=flat-square&logo=ko-fi&logoColor=white" alt="Ko-fi"></a>
+</p>
 
 <p align="center">
   <img src="screenshot%201.png" width="600" alt="Recipe library">
@@ -52,6 +66,7 @@ If you're moving from another recipe manager (Mealie, for example), you can have
 ---
 
 <p align="center">
+  <img src="icon-lettuce.png" width="48" alt=""><br>
   If Sporky saves you some time in the kitchen, you can buy me a coffee ☕<br><br>
   <a href="https://ko-fi.com/Y4I52CVTA8">
     <img src="https://img.shields.io/badge/Support%20me%20on%20Ko--fi-72a4f2?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Support me on Ko-fi">
