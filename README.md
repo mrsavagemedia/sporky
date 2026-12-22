@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="icon-lettuce.png" width="160" alt="Sporky icon">
+  <img src="icon lettuce.png" width="160" alt="Sporky icon">
 </p>
 
 <h1 align="center">Sporky</h1>
