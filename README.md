@@ -70,6 +70,12 @@ Hold an ingredient to see it in other units. With the calculator at the top swit
   <img src="screenshot%204%20cook%20mode%20conversions.png" width="800" alt="Cook mode unit conversions">
 </p>
 
+### ADHD/Large mode
+Focus on one step at a time.
+<p align="center">
+  <img src="screenshot largemode.png" width="500" alt="Settings">
+</p>
+
 ### Meal plan
 Add recipes to a meal plan, and Sporky suggests others that share their ingredients.
 <p align="center">
@@ -89,10 +95,15 @@ Adjust most things to your liking: font sizes, themes, tags and more.
 </p>
 
 ### Additional features
-Packs - add multiple recipes to a pack to create specialised shopping lists - eg. you have an event coming up and you're going to cook 3 extra recipes, but don't want them on the meal plan.
-Make - Type ingredients you have in, and Sporky will find recipes that contain those ingredients.
-Star ratings - Add stars to determine the quality of a recipe/meal.
-Notes - Notes sections for both "the author" - notes that came with the recipe. And "personal notes" so you can add anything to your tastes - eg. add less chili next time...
+
+### Packs
+Add multiple recipes to a pack to create specialised shopping lists - eg. you have an event coming up and you're going to cook 3 extra recipes, but don't want them on the meal plan.
+### Make
+Type ingredients you have in, and Sporky will find recipes that contain those ingredients.
+### Star ratings
+Add stars to determine the quality of a recipe/meal.
+### Notes
+Notes sections for both "the author" - notes that came with the recipe. And "personal notes" so you can add anything to your tastes - eg. add less chili next time...
 
 ---
 
