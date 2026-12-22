@@ -40,16 +40,20 @@ If you're moving from another recipe manager (Mealie, for example), you can have
 ## Screenshots
 
 <p align="center">
-  <img src="screenshot%202.png" width="600" alt="Recipe page"><br><br>
-  <img src="screenshot%203%20cook%20mode%20timers.png" width="600" alt="Cook mode with timers"><br><br>
-  <img src="screenshot%204%20cook%20mode%20conversions.png" width="600" alt="Cook mode unit conversions"><br><br>
-  <img src="screenshot%205%20meal%20plan.png" width="600" alt="Meal plan"><br><br>
-  <img src="screenshot%206%20shoppinglist.png" width="600" alt="Shopping list">
+  <img src="screenshot%202.png" width="1024" alt="Recipe page"><br><br>
+  <img src="screenshot%203%20cook%20mode%20timers.png" width="1024" alt="Cook mode with timers"><br><br>
+  <img src="screenshot%204%20cook%20mode%20conversions.png" width="1024" alt="Cook mode unit conversions"><br><br>
+  <img src="screenshot%205%20meal%20plan.png" width="1024" alt="Meal plan"><br><br>
+  <img src="screenshot%206%20shoppinglist.png" width="1024" alt="Shopping list">
 </p>
+
+---
 
 ---
 
 <p align="center">
   If Sporky saves you some time in the kitchen, you can buy me a coffee ☕<br><br>
-  <img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support me on Ko-fi">
+  <a href="https://ko-fi.com/Y4I52CVTA8">
+    <img src="https://img.shields.io/badge/Support%20me%20on%20Ko--fi-72a4f2?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Support me on Ko-fi">
+  </a>
 </p>
