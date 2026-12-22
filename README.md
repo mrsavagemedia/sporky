@@ -59,7 +59,7 @@ If you're moving from another recipe manager (Mealie, for example), you can have
   <img src="screenshot%204%20cook%20mode%20conversions.png" width="1024" alt="Cook mode unit conversions"><br><br>
   <img src="screenshot%205%20meal%20plan.png" width="1024" alt="Meal plan"><br><br>
   <img src="screenshot%206%20shoppinglist.png" width="1024" alt="Shopping list">
-  <img src="screenshot%206%20settings.png" width="500" alt="Shopping list">
+  <img src="screenshot%206%20settings.png" width="500" alt="Settings pane">
 </p>
 
 ---
