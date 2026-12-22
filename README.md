@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="sporky-icon.png" width="160" alt="Sporky icon">
+  <img src="icon-lettuce.png" width="160" alt="Sporky icon">
 </p>
 
 <h1 align="center">Sporky</h1>
@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <img src="screenshot%201.png" width="600" alt="Recipe library">
+  <img src="screenshot-main.png" width="600" alt="Recipe library">
 </p>
 
 ## Features
