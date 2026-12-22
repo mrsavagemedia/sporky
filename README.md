@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <img src="screenshot_main.png" width="600" alt="Recipe library">
+  <img src="screenshot main.png" width="1024" alt="Recipe library">
 </p>
 
 ## Features
