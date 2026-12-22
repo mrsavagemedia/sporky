@@ -85,8 +85,14 @@ The meal plan builds a shopping list, adding matching ingredients together into 
 ### Make it yours
 Adjust most things to your liking: font sizes, themes, tags and more.
 <p align="center">
-  <img src="screenshot%207%20settings.png" width="500" alt="Settings">
+  <img src="screenshot settings.png" width="500" alt="Settings">
 </p>
+
+### Additional features
+Packs - add multiple recipes to a pack to create specialised shopping lists - eg. you have an event coming up and you're going to cook 3 extra recipes, but don't want them on the meal plan.
+Make - Type ingredients you have in, and Sporky will find recipes that contain those ingredients.
+Star ratings - Add stars to determine the quality of a recipe/meal.
+Notes - Notes sections for both "the author" - notes that came with the recipe. And "personal notes" so you can add anything to your tastes - eg. add less chili next time...
 
 ---
 
