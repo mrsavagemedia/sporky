@@ -6,8 +6,9 @@
 
 <p align="center">
   <b>A recipe manager for Windows, built for the kitchen.</b><br>
-  Browse your recipes, cook step by step with timers and unit conversions, plan meals, and build a shopping list.<br>
+  Browse and import your recipes, cook step by step with timers and unit conversions, plan meals, and build a shopping list.<br>
   Your recipes are plain <code>.md</code> files in a folder you control.
+  Optimised for vertical displays too for wall-mounted displays etc.
 </p>
 
 <p align="center">
