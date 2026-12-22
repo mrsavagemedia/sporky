@@ -53,8 +53,6 @@ If you're moving from another recipe manager (Mealie, for example), you can have
 
 ## Screenshots
 
-## Screenshots
-
 ### View a recipe before you start cooking
 <p align="center">
   <img src="screenshot%202.png" width="800" alt="Recipe page">
